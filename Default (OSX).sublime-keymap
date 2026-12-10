@@ -1,6 +1,6 @@
 [
   {
-      "keys": ["ctrl+command+option+g"],
-      "command": "process_gift_file"
+      "keys": ["ctrl+super+option+b","ctrl+super+option+m"],
+      "command": "create_moodle_users"
   }
 ]

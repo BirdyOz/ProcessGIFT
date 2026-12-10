@@ -1,7 +1,7 @@
  [{
      "id": "tools",
      "children": [{
-         "caption": "BirdyOz: Process GIFT file",
-         "command": "process_gift_file"
+         "caption": "BirdyOz: Create Moodle Users",
+         "command": "create_moodle_users"
      }]
  }]
